@@ -1,0 +1,117 @@
+{
+  "version": "2026-10-30",
+  "content": "Packaging and arithmetic reconciliation of saved results; no new pairing evaluation",
+  "smoothing_mapping_date": "2026-09-05",
+  "sources": {
+    "isolated": {
+      "historical_export": "benzene_only_presentation_dependent_WX_computed_pairs_only_0826.tsv",
+      "sha256": "77726f8bf8bfeb48bd192d2bfdf4237f012822da3576de11a0e268acb3c726eb",
+      "repository_url": "https://github.com/zsaron-555/Tableaux-Hourglass-Plabic-Graphs-and-Web-Duality/blob/main/benzene_only_0826.tsv",
+      "github_blob_sha1": "a8fe3dafc07309665cc05bc18ae53ea285a38f61",
+      "recheck_sha256": "81eb34a38bb72c70ef23da80eec9e12aeb368785aa8993e02b2f63f18c4395f9",
+      "computed_provenance_sha256": "046874d737b3184da4b5fad263df08685afd626f42342ae7a2e00e306aab22b7",
+      "vanishing_provenance_sha256": "06644fb60613bb8b98948923bcc5c8ddaeb69e576c0011675d2575227ff43a44"
+    },
+    "chain": {
+      "historical_export": "chain_benzene_presentation_dependent_WX_computed_pairs_only_0826.tsv",
+      "sha256": "4f6fc95ff37bf6f1189d3d938c3511d01f19eaad09c427be2885ed4386ad5e60",
+      "repository_url": "https://github.com/zsaron-555/Tableaux-Hourglass-Plabic-Graphs-and-Web-Duality/blob/main/chain_benzene_0826.tsv",
+      "github_blob_sha1": "b6a66295b595e32c7b2c516f8853b8dfc5acdd88",
+      "recheck_sha256": "ecfd0894658889fd4f8778b67944b36ced5a5fc204cee618fb309e05b19b176d",
+      "computed_provenance_sha256": "a472e15b09b02e7cb5679e7705692539165798af8f3a3056a48e037b92fdc7a1",
+      "vanishing_provenance_sha256": "ab8e84f9510b4e21df97e9d578da0ad551ee74586c6f5c4381f5dc16eb0a1d72"
+    }
+  },
+  "tables": {
+    "isolated": {
+      "rows": 18492,
+      "term_origins": {
+        "computed": 35911,
+        "vanishing": 38057
+      },
+      "recurrence_disagreements": 0,
+      "nonzero_corrected_rows": 602,
+      "columns": [
+        "W word",
+        "X word",
+        "X presentation",
+        "T",
+        "T'",
+        "B",
+        "B'",
+        "Top corrected",
+        "Bottom corrected",
+        "Difference",
+        "W family ID",
+        "X presentation ID",
+        "X benzene type",
+        "T state ID",
+        "T' state ID",
+        "B state ID",
+        "B' state ID",
+        "T origin",
+        "T' origin",
+        "B origin",
+        "B' origin",
+        "Historical TSV line"
+      ]
+    },
+    "chain": {
+      "rows": 4622,
+      "term_origins": {
+        "computed": 12759,
+        "vanishing": 24217
+      },
+      "recurrence_disagreements": 0,
+      "nonzero_corrected_rows": 80,
+      "columns": [
+        "W word",
+        "X word",
+        "X presentation",
+        "C_T",
+        "C_T'",
+        "(MB)'",
+        "C_M",
+        "(TM)'",
+        "E",
+        "C_B",
+        "C_B'",
+        "Top corrected",
+        "Middle corrected",
+        "Bottom corrected",
+        "Top - middle",
+        "Middle - bottom",
+        "W family ID",
+        "X presentation ID",
+        "X benzene type",
+        "C_T state ID",
+        "C_T' state ID",
+        "(MB)' state ID",
+        "C_M state ID",
+        "(TM)' state ID",
+        "E state ID",
+        "C_B state ID",
+        "C_B' state ID",
+        "C_T origin",
+        "C_T' origin",
+        "(MB)' origin",
+        "C_M origin",
+        "(TM)' origin",
+        "E origin",
+        "C_B origin",
+        "C_B' origin",
+        "Historical TSV line"
+      ]
+    }
+  },
+  "isolated_label_correction": {
+    "source_record_sha256": "a1f1955aded0c1f4ecd65abf3a781153f4893e1b844ea605294bed77e9040442",
+    "mapping": {
+      "T'": "historical Sm(B) value and __sm_bottom state ID",
+      "B'": "historical Sm(T) value and __sm_top state ID"
+    },
+    "scope": "uniform across every isolated row; no scalar attached to an exact state was altered"
+  },
+  "convention": "Recorded FLL source-orientation times unsigned-labeling-count convention; subtraction recurrences; reconciliation with local GPPSS tensor normalization remains open.",
+  "coverage": "Retained family/X comparisons with at least one directly computed constituent. Omitted rows are not asserted to be zero by this supplement."
+}

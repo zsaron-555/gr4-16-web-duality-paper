@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+*_pairing_values.tsv
+*_pairing_values_tasks.tsv
+*_pairing_values_timeout_states/
+release-assets/
